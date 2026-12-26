@@ -1,0 +1,13 @@
+{
+  "name": "perchance-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Keeps perchance.org/api-gen open in headless Chromium so its MQTT image API bridge stays online 24/7. Exposes an HTTP endpoint for health checks and keep-alive pings.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
